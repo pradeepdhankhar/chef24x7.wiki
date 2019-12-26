@@ -14,7 +14,7 @@ DATABASES = {
 }
 }
 `
-python manage.py migrate
+`python manage.py migrate`
 
 In case mongo didn't get the directory path try this:
 
